@@ -19,4 +19,4 @@ A sophisticated vehicle preservation system for FiveM servers that automatically
 2. Place in your `resources` folder
 3. Add to `server.cfg`:
    ```lua
-   ensure vehiclesaver
+   ensure Garage-System-FiveM
